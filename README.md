@@ -8,7 +8,7 @@ Trust the signing key once, then add the repository to `/etc/pacman.conf`:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/amr0th/ferestre-pacman/main/ferestre.asc | sudo pacman-key --add -
-sudo pacman-key --lsign-key F770AC42CAF0AB962B24C42DD25D63237A1A84F2
+sudo pacman-key --lsign-key 283E3BF40BB4A34554DA7CBD6F4498531E72261E
 printf '\n[ferestre]\nServer = https://raw.githubusercontent.com/amr0th/ferestre-pacman/main/archlinux/$arch\n' | sudo tee -a /etc/pacman.conf
 sudo pacman -Syu ferestre
 ```
@@ -19,7 +19,7 @@ The signing key is the one the [dnf repository](https://github.com/amr0th/ferest
 
 ```
 Ferestre packages <5495537+amr0th@users.noreply.github.com>
-F770 AC42 CAF0 AB96 2B24  C42D D25D 6323 7A1A 84F2
+283E 3BF4 0BB4 A345 54DA  7CBD 6F44 9853 1E72 261E
 ```
 
 ## How it works
